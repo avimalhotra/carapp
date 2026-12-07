@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f5f6f2"><title>Apex • Drive dashboard</title><link rel="stylesheet" href="./style.css"></head>
+<body><header><div class="bar"><div class="brand"><svg viewBox="0 0 44 30" aria-hidden="true"><path d="M1 27 20 3h9L10 27zm16 0L30 10l12 17H31l-3-5-4 5z"/></svg>APEX</div><span class="brandline"></span><span class="product">Drive telemetry</span><button id="gps" class="gps"><i></i><span>Enable GPS</span></button></div></header>
+<main><div class="title"><div><div class="eyebrow"><span class="stripe">///</span> DRIVE CONSOLE</div><h1>Dashboard</h1></div><span id="date"></span></div>
+<section class="layout">
+<article class="speedcard"><div class="cardtop"><span class="eyebrow"><i class="lime"></i> LIVE SPEED</span><span class="chip">GPS</span></div>
+<div class="instrument"><svg id="dial" viewBox="0 0 420 250" aria-hidden="true"></svg><div class="reading"><strong id="speed">—</strong><small>km/h</small></div></div>
+<div class="speedfoot"><span><i id="signal"></i><b id="gpsState">GPS offline</b></span><span id="accuracy">± — m</span></div></article>
+<div class="side"><article class="paper session"><div class="head"><span class="eyebrow">SESSION STATS</span><span data-icon="activity"></span></div><div class="stats"><div><small>Top speed</small><strong id="top">—</strong><em>km/h</em></div><div><small>Distance</small><strong id="distance">0.00</strong><em>km</em></div><div><small>Duration</small><strong id="duration">00:00</strong><em>min : sec</em></div></div></article>
+<article class="paper trace"><div class="head"><span class="eyebrow">SPEED TRACE</span><span class="tag">Last 60 s</span></div><div class="plot"><div id="axis"></div><svg id="trace" viewBox="0 0 400 70" preserveAspectRatio="none" aria-label="Speed over the last minute"></svg></div></article></div></section>
+<section class="performance"><div class="perfhead"><div><div class="eyebrow"><span class="stripe">///</span> RUN TIMING</div><h2>Performance</h2></div><button id="arm"><span data-icon="play"></span><span id="armText">Arm timer</span></button></div>
+<div id="metrics"></div><p id="message" role="status">Arm the timer while stationary to measure your next run.</p></section>
+</main><script type="module" src="./app.js"></script></body></html>
